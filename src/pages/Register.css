@@ -1,0 +1,49 @@
+/* Page background */
+.register-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(120deg, #74ebd5, #ACB6E5);
+    font-family: Arial, sans-serif;
+}
+
+/* Form box */
+.register-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.register-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.register-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+.register-box button {
+    width: 100%;
+    padding: 10px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.register-box button:hover {
+    background: #45a049;
+}

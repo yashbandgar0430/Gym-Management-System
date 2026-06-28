@@ -1,0 +1,65 @@
+.profile-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+}
+
+.profile-wrap {
+  padding-top: 90px;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.profile-title {
+  color: #fff;
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.card {
+  background: rgba(0,0,0,0.35);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 18px;
+  padding: 18px;
+  backdrop-filter: blur(12px);
+  color: rgba(255,255,255,0.9);
+}
+
+.card h3 {
+  color: #ff4b2b;
+  margin-bottom: 10px;
+}
+
+.active {
+  color: #00ff7f;
+  font-weight: bold;
+}
+
+.expired {
+  color: red;
+  font-weight: bold;
+}
+
+.suggestion ul {
+  padding-left: 18px;
+}
+
+.profile-loading {
+  color: white;
+  padding-top: 100px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}

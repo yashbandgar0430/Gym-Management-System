@@ -1,0 +1,62 @@
+.diet-page { min-height: 100vh; background: linear-gradient(135deg, #0f0f0f, #1a1a1a); }
+.diet-wrap { padding-top: 90px; padding: 90px 22px 40px; max-width: 1100px; margin: 0 auto; }
+.diet-topbar { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+
+.badge {
+  display: inline-block; padding: 6px 12px; border-radius: 999px;
+  background: rgba(255, 75, 43, 0.18); color: #fff;
+  border: 1px solid rgba(255, 75, 43, 0.35);
+}
+.title { color: #fff; font-size: 40px; margin: 12px 0 8px; }
+.title span { color: #ff4b2b; }
+.sub { color: rgba(255,255,255,0.8); max-width: 760px; }
+
+.btn {
+  height: 40px; padding: 0 14px; border-radius: 12px; font-weight: 800; cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.18);
+}
+.btn.ghost { background: rgba(255,255,255,0.08); color: #fff; backdrop-filter: blur(8px); }
+.btn.cta { border: none; color: #fff; background: linear-gradient(45deg, #ff4b2b, #ff1c00); }
+
+.goalTabs { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.tab {
+  height: 36px; padding: 0 12px; border-radius: 999px; cursor: pointer; font-weight: 900;
+  border: 1px solid rgba(255,255,255,0.18); background: rgba(0,0,0,0.18); color: #fff;
+}
+.tab.active { border-color: rgba(255, 75, 43, 0.7); background: rgba(255, 75, 43, 0.16); }
+
+.dietCard {
+  margin-top: 14px;
+  background: rgba(0,0,0,0.35);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 18px;
+  padding: 16px;
+  backdrop-filter: blur(12px);
+}
+
+.dietHead { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; }
+.dietHead h2 { color: #fff; margin: 0; }
+.cal { color: rgba(255,255,255,0.8); font-weight: 900; }
+
+.cols { margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.col {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+  padding: 14px;
+  color: rgba(255,255,255,0.88);
+}
+.col h3 { color: #fff; margin: 0 0 10px; }
+.col ul { margin: 0; padding-left: 18px; }
+
+.suggest {
+  margin-top: 18px;
+  border-radius: 18px;
+  padding: 18px;
+  background: rgba(255, 75, 43, 0.14);
+  border: 1px solid rgba(255, 75, 43, 0.35);
+  color: #fff;
+  backdrop-filter: blur(10px);
+}
+
+@media (max-width: 900px) { .cols { grid-template-columns: 1fr; } .title { font-size: 34px; } }
